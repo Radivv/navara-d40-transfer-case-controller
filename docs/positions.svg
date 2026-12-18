@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 200" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15">
+  <rect width="900" height="200" rx="14" fill="#0f1420"/>
+  <line x1="80" y1="100" x2="820" y2="100" stroke="#3a4a6b" stroke-width="6" stroke-linecap="round"/>
+  <g fill="#97a3bd" font-size="13" text-anchor="middle">
+    <text x="80" y="150">end + spring</text><text x="820" y="150">end + spring</text>
+    <text x="290" y="150">resistance</text><text x="610" y="150">resistance</text>
+  </g>
+  <g fill="#d6aa4c"><circle cx="80" cy="100" r="9"/><circle cx="820" cy="100" r="9"/></g>
+  <g fill="#1b2436" stroke="#d6aa4c" stroke-width="2">
+    <rect x="130" y="72" width="110" height="56" rx="10"/><rect x="395" y="72" width="110" height="56" rx="10"/><rect x="660" y="72" width="110" height="56" rx="10"/>
+  </g>
+  <g fill="#e8ecf4" text-anchor="middle" font-weight="700" font-size="18">
+    <text x="185" y="98">2WD</text><text x="450" y="98">4WD</text><text x="715" y="98">4LO</text>
+  </g>
+  <g fill="#97a3bd" text-anchor="middle" font-size="12">
+    <text x="185" y="117">0x102 / 0x5506</text><text x="450" y="117">0xDDD0E</text><text x="715" y="117">0x5090A</text>
+  </g>
+  <g stroke="#97a3bd" stroke-width="2"><line x1="290" y1="86" x2="290" y2="114"/><line x1="610" y1="86" x2="610" y2="114"/></g>
+  <text x="250" y="40" fill="#d6aa4c" text-anchor="middle" font-weight="700">◀ R (RPWM, D9)</text>
+  <text x="650" y="40" fill="#d6aa4c" text-anchor="middle" font-weight="700">L (LPWM, D10) ▶</text>
+  <text x="450" y="185" fill="#97a3bd" text-anchor="middle" font-size="13">2WD ↔ 4LO always stops at 4WD first</text>
+</svg>
